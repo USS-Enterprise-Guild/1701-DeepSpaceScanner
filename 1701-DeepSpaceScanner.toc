@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: 1701 Addons - DeepSpaceScanner
+## Notes: Records and deduplicates combat log events during encounters for building BigWigs boss modules.
+## Author: USS Enterprise Guild
+## Version: 1.0.0
+## SavedVariables: DeepSpaceScannerDB
+
+Lib1701.lua
+1701-DeepSpaceScanner.lua
